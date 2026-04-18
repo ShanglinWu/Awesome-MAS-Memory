@@ -4,6 +4,10 @@ This is a repository page for our survey "Memory in LLM-based Multi-agent System
 
 
 
+**News:** 🎉🎉 Our paper is accepted by PAKDD 2026! Check our paper here: https://www.techrxiv.org/doi/full/10.36227/techrxiv.176539617.79044553/v1. Welcome to cite our paper!
+
+
+
 ## Related Surveys
 |Title|Type|
 |---|---|
