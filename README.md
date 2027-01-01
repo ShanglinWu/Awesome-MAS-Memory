@@ -71,6 +71,7 @@ This is a repository page for our survey "Memory in LLM-based Multi-agent System
 |[Which agent causes task failures and when? on automated failure attribution of llm multi-agent systems](https://arxiv.org/pdf/2505.00212?)|Local|
 |[Pc-agent: A hierarchical multi-agent collaboration framework for complex task automation on pc](https://arxiv.org/pdf/2502.14282)|Hybrid|
 |[Latent Collaboration in Multi-Agent Systems](https://arxiv.org/pdf/2511.20639)|Shared|
+|[Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/pdf/2611.10439)|Hybrid|
 
 ![An example of LLM-MAS for Collaborative Patient Diagnosis.](image.png)
 An example of LLM-MAS for Collaborative Patient Diagnosis.
